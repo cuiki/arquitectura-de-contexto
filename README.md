@@ -9,12 +9,13 @@ Una skill para trabajar con Claude y otros agentes con el contexto **gobernado**
 - `es/skills/arquitectura-de-contexto/`: la skill, en español.
 - `es/plantillas/`: instrucciones generales para Claude, cabecera de proyecto, `PROJECT-STATE`, `CLAUDE.md` para Claude Code, el dossier del caso para portafolio y los prompts de auditoría, cierre, arranque y caso.
 - `en/`: lo mismo en inglés, con la skill `context-architecture`.
+- `dist/`: las dos skills en ZIP, listas para subir a Claude.
 
 Instala una sola versión por agente.
 
 ## Instalar
 
-**Claude (app, chat y Cowork).** Descarga `arquitectura-de-contexto.zip` desde [Releases](https://github.com/cuiki/arquitectura-de-contexto/releases/latest) y súbelo en Customize > Skills > Upload a skill.
+**Claude (app, chat y Cowork).** Descarga [arquitectura-de-contexto.zip](https://github.com/cuiki/arquitectura-de-contexto/raw/main/dist/arquitectura-de-contexto.zip) y súbelo en Customize > Skills > Upload a skill.
 
 **Claude Code.**
 
@@ -56,12 +57,13 @@ A skill for working with Claude and other agents on **governed** context: every 
 - `en/skills/context-architecture/`: the skill, in English.
 - `en/templates/`: general instructions for Claude, project header, `PROJECT-STATE`, `CLAUDE.md` for Claude Code, the case dossier for a portfolio, and the audit, closing, start and case prompts.
 - `es/`: the same in Spanish, with the `arquitectura-de-contexto` skill.
+- `dist/`: both skills as ZIP files, ready to upload to Claude.
 
 Install one version per agent.
 
 ### Install
 
-**Claude (app, chat and Cowork).** Download `context-architecture.zip` from [Releases](https://github.com/cuiki/arquitectura-de-contexto/releases/latest) and upload it in Customize > Skills > Upload a skill.
+**Claude (app, chat and Cowork).** Download [context-architecture.zip](https://github.com/cuiki/arquitectura-de-contexto/raw/main/dist/context-architecture.zip) and upload it in Customize > Skills > Upload a skill.
 
 **Claude Code.**
 
