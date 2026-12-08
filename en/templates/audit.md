@@ -1,0 +1,12 @@
+Audit this project with the context-architecture skill, in audit mode: don't change anything yet.
+
+Read the project's current instructions, its files and its PROJECT-STATE if there is one. Use the project's memory and earlier chats only as hints.
+
+Give me:
+1. The context map: where each component (Decision, Criterion, Memory, World, Standard) lives today and whether it's complete, partial or missing.
+2. Provenance, validity and authority: what share of elements has a source and date, which expire or have expired, and which judgments have no approver.
+3. Which parts of the current instructions should move out to documents, and which component each one goes to.
+4. A new header for this project, ready to paste.
+5. The three most important gaps and how to fill them.
+6. Memory entries that are stale or contradict the documents, with the correction you propose.
+7. If it's a portfolio project: the state of its dossier and what still needs capturing while it can be.

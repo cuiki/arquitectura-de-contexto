@@ -1,0 +1,40 @@
+{
+  "name": "arquitectura-de-contexto",
+  "owner": {
+    "name": "Cuiki",
+    "url": "https://github.com/cuiki"
+  },
+  "metadata": {
+    "description": "Arquitectura de Contexto: un método para trabajar con agentes con el contexto gobernado. Context Architecture: a method for working with agents on governed context."
+  },
+  "plugins": [
+    {
+      "name": "arquitectura-de-contexto",
+      "source": "./es",
+      "strict": false,
+      "skills": ["./skills/arquitectura-de-contexto"],
+      "description": "Arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso. En español.",
+      "version": "1.0.0",
+      "author": { "name": "Cuiki", "url": "https://github.com/cuiki" },
+      "homepage": "https://github.com/cuiki/arquitectura-de-contexto",
+      "repository": "https://github.com/cuiki/arquitectura-de-contexto",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["context", "contexto", "design", "governance", "skills"]
+    },
+    {
+      "name": "context-architecture",
+      "source": "./en",
+      "strict": false,
+      "skills": ["./skills/context-architecture"],
+      "description": "Builds, audits and maintains a project's governed context (Decision, Criterion, Memory, World, Standard), its gate, Claude Code prompts and the case dossier. In English.",
+      "version": "1.0.0",
+      "author": { "name": "Cuiki", "url": "https://github.com/cuiki" },
+      "homepage": "https://github.com/cuiki/arquitectura-de-contexto",
+      "repository": "https://github.com/cuiki/arquitectura-de-contexto",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["context", "design", "governance", "skills"]
+    }
+  ]
+}
