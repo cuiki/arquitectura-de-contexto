@@ -54,6 +54,10 @@ MIT. Ver [LICENSE](LICENSE).
 
 ## English
 
+**Make AI work from what you decided, not from what it assumes.**
+
+Your decisions stay yours: your vision and the evidence travel with the work, in one session or across many agents at once, and the story of what happens is there for whoever needs to see it.
+
 *Fiel* is Spanish for "faithful". It is a context system for working with Claude and other agents. With Fiel, context is **governed**: every decision, criterion, piece of evidence and standard says where it comes from, who approved it and how long it holds. It comes with a skill and templates to use the method in your projects.
 
 ### What's inside
