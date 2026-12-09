@@ -1,6 +1,6 @@
 ---
 name: fiel
-description: Fiel, sistema de contexto (antes arquitectura-de-contexto): arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso para el portafolio.
+description: Fiel, sistema de contexto (antes arquitectura-de-contexto). Arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso para el portafolio.
 ---
 
 # Fiel — sistema de contexto para trabajar con IA
