@@ -1,4 +1,4 @@
-We're applying the new way of working to this project, with the context-architecture skill. It's a new project with little work done: [what already exists, e.g. a prototype in the "…" artifact (link)].
+We're applying the new way of working to this project, with the fiel-en skill. It's a new project with little work done: [what already exists, e.g. a prototype in the "…" artifact (link)].
 
 First, without writing anything:
 1. If the project has a folder, ask me for access to it, not only to docs. Read the header, the project files, the previous chat's record if there is one, and what's already been done. Search the project's chats for what was already decided and why.

@@ -1,6 +1,6 @@
 # [Proyecto] — cabecera
 
-Aplican mis instrucciones generales y la skill arquitectura-de-contexto. Esta cabecera agrega solo lo propio de este proyecto.
+Aplican mis instrucciones generales y la skill fiel. Esta cabecera agrega solo lo propio de este proyecto.
 
 - **Tipo:** [solo chat | chat + Claude Code | consultoría con cliente]
 - **Para qué existe (2–3 líneas):** …

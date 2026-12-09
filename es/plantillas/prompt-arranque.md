@@ -1,4 +1,4 @@
-Vamos a aplicar a este proyecto la nueva forma de trabajo, con la skill arquitectura-de-contexto. Es un proyecto nuevo, con poco trabajo hecho: [lo que ya existe, p. ej. un prototipo en el artifact «…» (enlace)].
+Vamos a aplicar a este proyecto la nueva forma de trabajo, con la skill fiel. Es un proyecto nuevo, con poco trabajo hecho: [lo que ya existe, p. ej. un prototipo en el artifact «…» (enlace)].
 
 Primero, sin escribir nada:
 1. Si el proyecto tiene carpeta, pídeme acceso a ella, no solo a docs. Lee la cabecera, los archivos del proyecto, el registro del chat anterior si existe y lo que ya se hizo. Busca en los chats del proyecto lo que ya se decidió y por qué.

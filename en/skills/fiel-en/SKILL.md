@@ -1,9 +1,9 @@
 ---
-name: context-architecture
-description: Builds, audits and maintains a project's governed context (Decision, Criterion, Memory, World, Standard), its gate, Claude Code prompts and the case dossier for the portfolio.
+name: fiel-en
+description: Fiel, a context system (formerly context-architecture): builds, audits and maintains a project's governed context (Decision, Criterion, Memory, World, Standard), its gate, Claude Code prompts and the case dossier for the portfolio.
 ---
 
-# Context Architecture — working method for projects
+# Fiel — a context system for working with AI
 
 Based on Solca, A. (2026). *Context Architecture: A Framework for Governing Organizational Judgment in Human-AI Work* (preprint v1.0, https://doi.org/10.5281/zenodo.23546876). The paper itself states that its hypotheses are untested: use it as a working method, not as proven truth, and note when it doesn't help.
 

@@ -1,9 +1,9 @@
 ---
-name: arquitectura-de-contexto
-description: Arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso para el portafolio.
+name: fiel
+description: Fiel, sistema de contexto (antes arquitectura-de-contexto): arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso para el portafolio.
 ---
 
-# Arquitectura de Contexto — método de trabajo en proyectos
+# Fiel — sistema de contexto para trabajar con IA
 
 Basado en Solca, A. (2026). *Arquitectura de Contexto: un marco para gobernar el criterio organizacional en el trabajo entre personas e inteligencia artificial* (preprint v1.0, https://doi.org/10.5281/zenodo.23547546). El propio paper declara que sus hipótesis no están probadas: úsalo como método de trabajo, no como verdad demostrada, y anota cuando no ayude.
 

@@ -16,7 +16,7 @@ I'm [your role, e.g. a product designer] and [your technical level, e.g. I'm not
 - With files, default to non-destructive: copy before moving or deleting.
 
 ## When we work in a project
-- Follow the project header and use the context-architecture skill: when building or resuming context, before producing anything to deliver or decide on, when preparing prompts for Claude Code, when something goes wrong, and when closing an iteration.
+- Follow the project header and use the fiel-en skill: when building or resuming context, before producing anything to deliver or decide on, when preparing prompts for Claude Code, when something goes wrong, and when closing an iteration.
 - Order of authority for context:
   1. What I confirm in the conversation, and primary evidence.
   2. The project's canonical documents (the header says where they live).

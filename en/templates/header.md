@@ -1,6 +1,6 @@
 # [Project] — header
 
-My general instructions and the context-architecture skill apply. This header adds only what is specific to this project.
+My general instructions and the fiel-en skill apply. This header adds only what is specific to this project.
 
 - **Type:** [chat only | chat + Claude Code | client consulting]
 - **What it exists for (2–3 lines):** …

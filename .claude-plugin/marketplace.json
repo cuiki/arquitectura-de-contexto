@@ -1,40 +1,40 @@
 {
-  "name": "arquitectura-de-contexto",
+  "name": "fiel",
   "owner": {
     "name": "Cuiki",
     "url": "https://github.com/cuiki"
   },
   "metadata": {
-    "description": "Arquitectura de Contexto: un método para trabajar con agentes con el contexto gobernado. Context Architecture: a method for working with agents on governed context."
+    "description": "Fiel: un sistema de contexto para trabajar con IA. Fiel: a context system for working with AI."
   },
   "plugins": [
     {
-      "name": "arquitectura-de-contexto",
+      "name": "fiel",
       "source": "./es",
       "strict": false,
-      "skills": ["./skills/arquitectura-de-contexto"],
-      "description": "Arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso. En español.",
+      "skills": ["./skills/fiel"],
+      "description": "Fiel, sistema de contexto: arma, audita y mantiene el contexto gobernado de un proyecto (Decisión, Criterio, Memoria, Mundo, Estándar), su compuerta, los prompts para Claude Code y el dossier del caso. En español.",
       "version": "1.0.0",
       "author": { "name": "Cuiki", "url": "https://github.com/cuiki" },
-      "homepage": "https://github.com/cuiki/arquitectura-de-contexto",
-      "repository": "https://github.com/cuiki/arquitectura-de-contexto",
+      "homepage": "https://github.com/cuiki/fiel",
+      "repository": "https://github.com/cuiki/fiel",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["context", "contexto", "design", "governance", "skills"]
+      "keywords": ["fiel", "context", "contexto", "design", "governance", "skills"]
     },
     {
-      "name": "context-architecture",
+      "name": "fiel-en",
       "source": "./en",
       "strict": false,
-      "skills": ["./skills/context-architecture"],
-      "description": "Builds, audits and maintains a project's governed context (Decision, Criterion, Memory, World, Standard), its gate, Claude Code prompts and the case dossier. In English.",
+      "skills": ["./skills/fiel-en"],
+      "description": "Fiel, a context system: builds, audits and maintains a project's governed context (Decision, Criterion, Memory, World, Standard), its gate, Claude Code prompts and the case dossier. In English.",
       "version": "1.0.0",
       "author": { "name": "Cuiki", "url": "https://github.com/cuiki" },
-      "homepage": "https://github.com/cuiki/arquitectura-de-contexto",
-      "repository": "https://github.com/cuiki/arquitectura-de-contexto",
+      "homepage": "https://github.com/cuiki/fiel",
+      "repository": "https://github.com/cuiki/fiel",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["context", "design", "governance", "skills"]
+      "keywords": ["fiel", "context", "design", "governance", "skills"]
     }
   ]
 }

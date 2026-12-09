@@ -1,4 +1,4 @@
-Audit this project with the context-architecture skill, in audit mode: don't change anything yet.
+Audit this project with the fiel-en skill, in audit mode: don't change anything yet.
 
 Read the project's current instructions, its files and its PROJECT-STATE if there is one. Use the project's memory and earlier chats only as hints.
 

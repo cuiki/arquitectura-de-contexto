@@ -1,4 +1,4 @@
-Audita este proyecto con la skill arquitectura-de-contexto, en modo auditoría: no cambies nada todavía.
+Audita este proyecto con la skill fiel, en modo auditoría: no cambies nada todavía.
 
 Lee las instrucciones actuales del proyecto, sus archivos y su PROJECT-STATE si existe. Usa la memoria del proyecto y los chats anteriores solo como pistas.
 
