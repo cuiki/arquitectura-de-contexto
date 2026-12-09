@@ -5,7 +5,7 @@
     "url": "https://github.com/cuiki"
   },
   "metadata": {
-    "description": "Fiel: un sistema de contexto para trabajar con IA. Fiel: a context system for working with AI."
+    "description": "Fiel: a context system for working with AI. Fiel: un sistema de contexto para trabajar con IA."
   },
   "plugins": [
     {
